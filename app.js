@@ -25,7 +25,7 @@
   const theme=readStore('zubarev:theme','dark');
   document.documentElement.dataset.theme=theme==='light'?'light':'dark';
   function updateTheme(){document.querySelector('meta[name="theme-color"]').content=getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();try{tg()?.setHeaderColor(themeValue());tg()?.setBackgroundColor(themeValue());}catch{}}
-  function themeValue(){return document.documentElement.dataset.theme==='light'?'#f5f5ef':'#141916';}
+  function themeValue(){return getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();}
   updateTheme();
   $('theme').addEventListener('click',()=>{document.documentElement.dataset.theme=document.documentElement.dataset.theme==='dark'?'light':'dark';writeStore('zubarev:theme',document.documentElement.dataset.theme);updateTheme();});
   const plural=(n,a,b,c)=>n%10===1&&n%100!==11?a:n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?b:c;

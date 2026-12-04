@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#141916">
+<meta name="theme-color" content="#0b1923">
 <meta name="description" content="Фильмы, игры и стримы с Зубаревым. Поиск по названию, актёрам и жанрам, оценки и доступность записей в Telegram.">
 <meta property="og:title" content="Суперпоиск · Зубарев смотрит">
 <meta property="og:description" content="Найди тот самый фильм. Весь архив, новые записи и оценки в одном месте.">
 <title>Суперпоиск · Зубарев смотрит</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=20261116">
+<link rel="stylesheet" href="styles.css?v=20261204">
 <script src="https://telegram.org/js/telegram-web-app.js" async></script>
-<script src="search.js?v=20261116" defer></script>
-<script src="app.js?v=20261116" defer></script>
+<script src="search.js?v=20261204" defer></script>
+<script src="app.js?v=20261204" defer></script>
 </head>
 <body>
 <svg class="svg-defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -45,8 +45,21 @@
 <div class="workspace">
 <header class="topbar"><span>АРХИВ <span class="topbar-slash">/</span> @ZUBAREFFFWATCH</span><a href="https://t.me/zubarefffwatch" target="_blank" rel="noopener noreferrer">Открыть Telegram <span>↗</span></a></header>
 <main id="main" tabindex="-1">
-<section class="hero" aria-labelledby="heroTitle"><div class="hero-copy"><div class="eyebrow"><span class="live-dot"></span>ФИЛЬМЫ. СТРИМЫ. ХОРОШАЯ КОМПАНИЯ.</div><h1 id="heroTitle">Что <span>посмотрим?</span></h1><p id="heroSubtitle">Тот самый фильм, любимая реакция или что-то новое. <br>Весь архив Зубарева теперь под рукой.</p><div class="hero-stats" id="stats" aria-label="Статистика архива"><span class="skeleton stat-skeleton"></span></div></div><a class="featured hidden" id="featured" href="#"><div class="featured-top"><span>ПОСЛЕДНИЙ ФИЛЬМ</span><svg><use href="#i-arrow"/></svg></div><div class="featured-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><span class="film-symbol">Z.</span><span class="art-caption">СМОТРИМ ВМЕСТЕ</span></div><div class="featured-bottom"><strong id="featuredTitle"></strong><span id="featuredMeta"></span></div></a></section>
-<div class="sync-line"><span id="syncStatus" aria-live="polite">Загружаем каталог…</span><button id="refresh" type="button">Проверить обновление <span>↻</span></button></div>
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="hero-copy">
+    <div class="hero-channel">Зубарев смотрит</div>
+    <h1 id="heroTitle">Зимний <em>кинозал</em></h1>
+    <p id="heroSubtitle">Фильмы, игры и стримы из архива канала.</p>
+    <a class="featured hidden" id="featured" href="#">
+      <span class="featured-play" aria-hidden="true"><svg><use href="#i-play"/></svg></span>
+      <span class="featured-label"><small>Последний фильм</small><strong id="featuredTitle"></strong><span id="featuredMeta"></span></span>
+    </a>
+  </div>
+</section>
+<div class="catalog-meta">
+  <div class="hero-stats" id="stats" aria-label="Статистика архива"><span class="skeleton stat-skeleton"></span></div>
+  <div class="sync-line"><span id="syncStatus" aria-live="polite">Загружаем каталог…</span><button id="refresh" type="button">Проверить обновление <span>↻</span></button></div>
+</div>
 <section class="catalog-section" aria-labelledby="sectionTitle">
 <div class="section-heading"><div><div class="eyebrow" id="sectionEyebrow">ВЫБИРАЙ ПОД НАСТРОЕНИЕ</div><h2 id="sectionTitle">Весь каталог</h2></div><span class="section-counter" id="sectionCount"></span></div>
 <div class="genre-grid hidden" id="genreGrid"></div>
